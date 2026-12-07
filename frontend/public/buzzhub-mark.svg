@@ -1,0 +1,108 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 128 128"
+  role="img"
+  aria-labelledby="title description"
+>
+  <title id="title">BuzzHub</title>
+  <desc id="description">
+    A crowned queen bee inside a yellow geometric hexagon.
+  </desc>
+
+  <!-- Premium hexagonal frame -->
+  <path
+    d="M64 7 111 34v60l-47 27-47-27V34L64 7Z"
+    fill="#111111"
+    stroke="#F5C400"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M64 18 101 40v48l-37 22-37-22V40L64 18Z"
+    fill="none"
+    stroke="#F5C400"
+    stroke-opacity=".22"
+    stroke-width="2"
+  />
+
+  <!-- Queen crown -->
+  <path
+    d="M47 38 44 25l10 8 10-13 10 13 10-8-3 13H47Z"
+    fill="#F5C400"
+    stroke="#111111"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M48 39h32"
+    stroke="#F5C400"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+
+  <!-- Wings -->
+  <path
+    d="M52 61C39 48 26 51 27 64c1 13 13 19 25 10Z"
+    fill="#FFFFFF"
+    fill-opacity=".9"
+    stroke="#F5C400"
+    stroke-width="3"
+  />
+
+  <path
+    d="M76 61c13-13 26-10 25 3-1 13-13 19-25 10Z"
+    fill="#FFFFFF"
+    fill-opacity=".9"
+    stroke="#F5C400"
+    stroke-width="3"
+  />
+
+  <path
+    d="M34 59c5 1 11 5 17 12M94 59c-5 1-11 5-17 12"
+    fill="none"
+    stroke="#D8D8D8"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+
+  <!-- Head -->
+  <circle
+    cx="64"
+    cy="51"
+    r="11"
+    fill="#F5C400"
+    stroke="#111111"
+    stroke-width="3"
+  />
+
+  <!-- Antennae -->
+  <path
+    d="M58 43c-5-7-10-8-13-5M70 43c5-7 10-8 13-5"
+    fill="none"
+    stroke="#F5C400"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+
+  <!-- Queen bee body -->
+  <path
+    d="M64 58c-13 0-20 10-17 25 2 11 9 20 17 27 8-7 15-16 17-27 3-15-4-25-17-25Z"
+    fill="#F5C400"
+    stroke="#111111"
+    stroke-width="3"
+  />
+
+  <!-- Bee stripes -->
+  <path
+    d="M48 72h32M48 83h32M52 94h24"
+    fill="none"
+    stroke="#111111"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+
+  <!-- Small central highlight -->
+  <circle cx="60" cy="48" r="2.5" fill="#FFFFFF" fill-opacity=".7" />
+</svg>
